@@ -1,1 +1,3 @@
-## Mateus Pandino [![Gmail Badge](https://img.shields.io/badge/-matpandino@gmail.com-6633cc?style=flat-square&logo=Gmail&logoColor=white&link=mailto:matpandino@gmail.com)](mailto:matpandino@gmail.com)  [![Linkedin Badge](https://img.shields.io/badge/-Mateus%20Pandino-6633cc?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/matpandino/)](https://www.linkedin.com/in/matpandino/) 
+Hey, I'm Mateus. I like building things, mostly for web and mobile.
+
+[pandino.dev](https://www.pandino.dev) · [LinkedIn](https://www.linkedin.com/in/matpandino/) · [mat@pandino.dev](mailto:mat@pandino.dev)
